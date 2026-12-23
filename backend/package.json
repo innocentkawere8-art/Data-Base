@@ -1,0 +1,19 @@
+{
+  "name": "blessed-supprovet-nexus-accounting-api",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Secure PostgreSQL foundation for Blessed Supprovet NEXUS ERP accounting",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "db:migrate": "node src/migrate.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "pg": "^8.13.1",
+    "dotenv": "^16.4.5"
+  }
+}
